@@ -1,98 +1,106 @@
-# Workday Companion
 
-Build a modern, responsive SaaS web application called AI Workplace Productivity Assistant.
+# AI Workplace Productivity Assistant
 
-Purpose: Help professionals save time and improve workplace productivity through AI-powered email writing, research assistance and workplace chat.
+A modern, responsive workplace productivity application designed to help professionals manage everyday tasks more efficiently through AI-powered productivity tools.
 
-1. Dashboard & Navigation
+The application brings three productivity features together in one dashboard:
 
-Create a clean dashboard with:
+- **Smart Email Generator** – Create professional emails in different tones.
+- **AI Research Assistant** – Summarise topics or articles and provide key insights and recommendations.
+- **AI Workplace Chatbot** – Interact with a workplace-focused assistant for help with productivity, communication, administration and problem-solving.
 
-Collapsible sidebar navigation.
+## Features
 
-Overview dashboard with welcome message, feature cards and quick actions.
+### 1. Smart Email Generator
 
-Smart Email Generator.
+- Enter the purpose of an email, recipient and relevant details.
+- Choose between three tones: Formal, Friendly or Persuasive.
+- Generate professional emails with appropriate subject lines, greetings and sign-offs.
+- Edit generated email drafts.
+- Copy or regenerate generated content.
 
-AI Research Assistant.
+### 2. AI Research Assistant
 
-AI Workplace Chatbot.
+- Enter a research topic, question or paste an article.
+- Generate structured summaries.
+- Identify important findings and key information.
+- Provide practical insights and actionable recommendations.
+- Edit and copy generated results.
 
-Recent activity section.
+### 3. AI Workplace Chatbot
 
-2. Smart Email Generator
+- Ask workplace-related questions through an interactive chat interface.
+- Receive context-aware responses to workplace prompts.
+- Explore suggested prompts.
+- View conversation history.
+- Clear conversations when needed.
 
-Allow users to enter an email purpose, recipient, key details and select a tone: Formal, Friendly or Persuasive.
+### 4. Dashboard and User Interface
 
-Generate professional, context-specific emails with appropriate subject lines, greetings and sign-offs. Include editable output, Copy and Regenerate buttons.
+- Modern dashboard with feature shortcuts and recent activity.
+- Collapsible sidebar navigation.
+- Responsive desktop, tablet and mobile layouts.
+- Clean, minimalist SaaS-inspired design.
+- Soft sand, mocha green and watermelon pink colour palette.
+- Editable AI outputs and user-friendly controls.
 
-3. AI Research Assistant
+## Technology and Implementation
 
-Allow users to enter a topic, question or paste an article.
+This project is designed as a **frontend-only application**.
 
-Generate structured summaries, key findings, practical insights and actionable recommendations. Include editable results and Copy button.
+- No backend or database.
+- No user authentication.
+- No external AI API integrations.
+- Frontend-based simulated AI responses using structured prompt templates and response logic.
 
-4. AI Workplace Chatbot
+**Note:** The current implementation simulates AI-generated responses. Connecting to a live AI model such as ChatGPT would require an approved AI API integration and secure handling of API credentials.
 
-Create an interactive chat interface where users can ask workplace-related questions about productivity, communication, administration, problem-solving and professional development.
+## Responsible AI
 
-Provide relevant, contextual responses rather than repetitive generic answers. Include chat history, clear chat and suggested prompts.
+The application promotes responsible and ethical AI usage.
 
-5. Design & User Experience
+Users are encouraged to:
 
-Use a premium, minimalist SaaS dashboard design with:
+- Review and verify AI-generated content before using it professionally.
+- Avoid entering confidential company information or sensitive personal data.
+- Verify facts, figures, names and dates independently.
+- Treat AI-generated recommendations as guidance rather than a replacement for human judgement.
 
-Soft sand backgrounds.
+AI-generated content may contain inaccuracies or incomplete information.
 
-Mocha green as the primary colour.
+## Getting Started
 
-Watermelon pink as a subtle accent.
+1. Open the project in the development environment.
+2. Install the required project dependencies using the configured package manager.
+3. Start the development server using the project's configured command.
+4. Open the local development URL displayed in your terminal.
 
-Clean typography, rounded cards, subtle shadows and modern icons.
+**Note:** Installation and execution commands depend on the framework and configuration generated for the project. Refer to the project's `package.json` for available scripts.
 
-Consistent spacing and clear visual hierarchy.
+## Project Objectives
 
-Fully responsive desktop, tablet and mobile layouts.
+This project was developed as part of the **CapaCITI AI Skills Acceleration Programme** to demonstrate the practical application of AI concepts in workplace productivity.
 
-6. Technical Requirements
+The project aims to demonstrate:
 
-Frontend only. No backend, database, authentication or external API integrations.
+- Applying AI concepts to solve real-world workplace problems.
+- Designing structured prompts for different productivity tasks.
+- Creating a modern and user-friendly web application.
+- Making generated outputs editable and reusable.
+- Understanding responsible and ethical AI practices.
 
-Use realistic, context-aware simulated AI responses for all three tools. Avoid repetitive placeholder responses.
+## Future Improvements
 
-Use structured prompt templates for each feature.
+Potential future enhancements include:
 
-Make all generated outputs editable.
+- Integration with a live AI model for genuine AI-generated responses.
+- Secure backend integration for API management.
+- User accounts and persistent conversation history.
+- Exporting generated content into document formats.
+- Additional email tones and research formats.
+- Support for multiple languages.
+- Further accessibility and usability improvements.
 
-Implement working buttons, navigation, copy-to-clipboard, regenerate and clear chat functionality.
+## License
 
-Use local browser state where appropriate.
-
-Include loading animations and empty states.
-
-7. Responsible AI
-
-Display a clear disclaimer explaining that AI-generated content may contain errors, should be reviewed before workplace use, and must not contain confidential or sensitive company information.
-
-Important: Prioritise a complete, functional and visually polished application over unnecessary features. Ensure all three AI tools work within the frontend-only limitation.
-
-This project was built with [Lovable](https://lovable.dev).
-
-## Build with Lovable
-
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/de4a03b2-975f-4b99-83a1-eac9ec856ea1).
-
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
-
-## Development
-
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
-
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
-```
+No license has been specified for this project. A `LICENSE` file can be added if the project is intended for public distribution or reuse under specific terms.
