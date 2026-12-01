@@ -59,19 +59,42 @@ Its purpose is to demonstrate how AI concepts and structured prompt engineering 
 
 ---
 
+
 ## 3. Technologies and Tools Used
+
+The AI Workplace Productivity Assistant was developed using Lovable AI and the following technologies and development tools:
 
 | Technology / Tool | Purpose |
 |---|---|
 | Lovable AI | AI-assisted application development |
-| React | Frontend application framework |
-| TypeScript | Application development and type safety |
-| Tailwind CSS | Responsive styling and UI design |
-| Vite | Development and build tooling |
-| Lucide Icons | User interface icons |
+| React 19 | Frontend user interface development |
+| TypeScript 5 | Type-safe application development |
+| TanStack Start | Full-stack React application framework |
+| TanStack Router | Application routing and navigation |
+| TanStack Query | Data and state management |
+| Vite 8 | Development server and build tool |
+| Tailwind CSS 4 | Responsive styling and UI design |
+| Radix UI | Accessible and reusable UI components |
+| Lucide React | Icons and interface elements |
+| React Hook Form | Form handling and validation |
+| Zod | Data validation and schema definition |
+| Recharts | Data visualisation and charts |
+| date-fns | Date formatting and manipulation |
+| Sonner | Toast notifications |
+| ESLint | Code quality and linting |
+| Prettier | Code formatting |
+| Vitest | Testing framework |
 | GitHub | Source code hosting and project documentation |
 
-*Note: The technology list should be adjusted to match the actual dependencies and tools generated in the final Lovable project.*
+### AI Implementation
+
+The application uses structured prompt templates and frontend-based response logic to simulate AI-assisted productivity workflows.
+
+No external AI API or dedicated backend service is currently connected.
+
+**Note:** The project includes TanStack Start, a framework capable of supporting server-side functionality. However, the current application is intended to operate without a dedicated backend or database.
+
+
 
 ### AI Implementation
 
