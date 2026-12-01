@@ -4,6 +4,7 @@ import {
   Link,
   createRootRouteWithContext,
   useRouter,
+  useRouterState,
   HeadContent,
   Scripts,
   type ErrorComponentProps,
@@ -12,6 +13,17 @@ import { useEffect, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
+import { SidebarProvider, SidebarTrigger } from "@/components/ui/sidebar";
+import { Toaster } from "@/components/ui/sonner";
+import { AppSidebar } from "@/components/app-sidebar";
+import { ResponsibleAiBanner } from "@/components/responsible-ai-banner";
+
+const ROUTE_TITLES: Record<string, string> = {
+  "/": "Overview",
+  "/email": "Smart Email Generator",
+  "/research": "AI Research Assistant",
+  "/chat": "AI Workplace Chatbot",
+};
 
 function NotFoundComponent() {
   return (
@@ -75,22 +87,35 @@ function ErrorComponent({ error, reset }: ErrorComponentProps) {
 
 export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()({
   head: () => ({
-    // Replace these placeholders with the app's name and description when first building the app.
-    // Each content route, / included, must still set its own head(). Never add og:image or
-    // twitter:image here: every page without its own would inherit the root's preview image.
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Lovable App" },
-      { name: "description", content: "Lovable Generated Project" },
-      { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Lovable App" },
-      { property: "og:description", content: "Lovable Generated Project" },
+      { title: "AI Workplace Productivity Assistant" },
+      {
+        name: "description",
+        content:
+          "Save time at work with AI-powered email drafting, structured research briefs, and workplace chat.",
+      },
+      { property: "og:title", content: "AI Workplace Productivity Assistant" },
+      {
+        property: "og:description",
+        content:
+          "Save time at work with AI-powered email drafting, structured research briefs, and workplace chat.",
+      },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:site", content: "@Lovable" },
     ],
     links: [
+      { rel: "preconnect", href: "https://fonts.googleapis.com" },
+      {
+        rel: "preconnect",
+        href: "https://fonts.gstatic.com",
+        crossOrigin: "anonymous",
+      },
+      {
+        rel: "stylesheet",
+        href: "https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..600&family=Fraunces:opsz,wght@9..144,500..700&display=swap",
+      },
       {
         rel: "stylesheet",
         href: appCss,
@@ -120,11 +145,40 @@ function RootShell({ children }: { children: ReactNode }) {
 
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
+  const pathname = useRouterState({
+    select: (router) => router.location.pathname,
+  });
+  const pageTitle = ROUTE_TITLES[pathname] ?? "Workspace";
 
   return (
     <QueryClientProvider client={queryClient}>
-      {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
-      <Outlet />
+      <SidebarProvider>
+        <div className="flex min-h-screen w-full bg-background">
+          <AppSidebar />
+          <div className="flex min-w-0 flex-1 flex-col">
+            <header className="sticky top-0 z-20 flex h-14 items-center justify-between gap-3 border-b border-border bg-background/90 px-4 backdrop-blur-sm sm:px-6">
+              <div className="flex min-w-0 items-center gap-3">
+                <SidebarTrigger aria-label="Toggle navigation sidebar" />
+                <span className="h-4 w-px bg-border" aria-hidden="true" />
+                <span className="truncate text-sm font-medium text-foreground">{pageTitle}</span>
+              </div>
+              <span className="hidden items-center gap-1.5 rounded-full bg-watermelon-soft px-3 py-1 text-xs font-medium text-watermelon-foreground sm:inline-flex">
+                <span className="size-1.5 rounded-full bg-watermelon" aria-hidden="true" />
+                Review AI outputs before use
+              </span>
+            </header>
+
+            <main className="mx-auto flex w-full max-w-6xl flex-1 flex-col px-4 py-6 sm:px-6 lg:px-8">
+              <Outlet />
+            </main>
+
+            <footer className="mx-auto w-full max-w-6xl px-4 pb-6 sm:px-6 lg:px-8">
+              <ResponsibleAiBanner compact />
+            </footer>
+          </div>
+        </div>
+      </SidebarProvider>
+      <Toaster position="bottom-right" />
     </QueryClientProvider>
   );
 }
