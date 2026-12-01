@@ -1,106 +1,186 @@
 
 # AI Workplace Productivity Assistant
 
-A modern, responsive workplace productivity application designed to help professionals manage everyday tasks more efficiently through AI-powered productivity tools.
+An AI-powered workplace productivity web application designed to help professionals automate everyday tasks, improve communication and save time through intelligent productivity tools.
 
-The application brings three productivity features together in one dashboard:
+Developed as part of the **CapaCITI AI Skills Acceleration Programme** using Lovable AI.
 
-- **Smart Email Generator** – Create professional emails in different tones.
-- **AI Research Assistant** – Summarise topics or articles and provide key insights and recommendations.
-- **AI Workplace Chatbot** – Interact with a workplace-focused assistant for help with productivity, communication, administration and problem-solving.
+---
 
-## Features
+## 1. Project Overview
 
-### 1. Smart Email Generator
+The AI Workplace Productivity Assistant is a modern, responsive web application that brings essential workplace productivity tools together in one user-friendly dashboard.
 
-- Enter the purpose of an email, recipient and relevant details.
-- Choose between three tones: Formal, Friendly or Persuasive.
-- Generate professional emails with appropriate subject lines, greetings and sign-offs.
-- Edit generated email drafts.
-- Copy or regenerate generated content.
+The application focuses on three key areas: professional email generation, research assistance and workplace communication.
 
-### 2. AI Research Assistant
+Its purpose is to demonstrate how AI concepts and structured prompt engineering can be applied to solve real-world workplace challenges, improve efficiency and support better decision-making.
 
-- Enter a research topic, question or paste an article.
+---
+
+## 2. Features Implemented
+
+### Smart Email Generator
+- Generate professional emails based on user-provided instructions.
+- Support three communication tones:
+  - Formal
+  - Friendly
+  - Persuasive
+- Generate appropriate email subject lines, greetings and sign-offs.
+- Edit generated email content.
+- Copy and regenerate email drafts.
+
+### AI Research Assistant
+- Enter research topics, questions or paste articles.
 - Generate structured summaries.
-- Identify important findings and key information.
-- Provide practical insights and actionable recommendations.
+- Identify key findings and important information.
+- Provide practical insights and recommendations.
 - Edit and copy generated results.
 
-### 3. AI Workplace Chatbot
+### AI Workplace Chatbot
+- Interactive workplace assistant interface.
+- Respond to workplace-related questions and prompts.
+- Assist with productivity, communication, administration and problem-solving.
+- Suggested prompts for common workplace tasks.
+- Chat history and clear conversation functionality.
 
-- Ask workplace-related questions through an interactive chat interface.
-- Receive context-aware responses to workplace prompts.
-- Explore suggested prompts.
-- View conversation history.
-- Clear conversations when needed.
-
-### 4. Dashboard and User Interface
-
-- Modern dashboard with feature shortcuts and recent activity.
-- Collapsible sidebar navigation.
+### Dashboard & User Interface
+- Modern SaaS-inspired dashboard.
+- Sidebar navigation.
 - Responsive desktop, tablet and mobile layouts.
-- Clean, minimalist SaaS-inspired design.
-- Soft sand, mocha green and watermelon pink colour palette.
-- Editable AI outputs and user-friendly controls.
+- Recent activity section.
+- Editable AI outputs.
+- Loading animations and user-friendly interface controls.
 
-## Technology and Implementation
+### Responsible AI
+- Responsible AI usage disclaimer.
+- Encourages users to verify AI-generated information.
+- Advises against sharing confidential or sensitive information.
+- Promotes human oversight and responsible decision-making.
 
-This project is designed as a **frontend-only application**.
+---
 
-- No backend or database.
-- No user authentication.
-- No external AI API integrations.
-- Frontend-based simulated AI responses using structured prompt templates and response logic.
+## 3. Technologies and Tools Used
 
-**Note:** The current implementation simulates AI-generated responses. Connecting to a live AI model such as ChatGPT would require an approved AI API integration and secure handling of API credentials.
+| Technology / Tool | Purpose |
+|---|---|
+| Lovable AI | AI-assisted application development |
+| React | Frontend application framework |
+| TypeScript | Application development and type safety |
+| Tailwind CSS | Responsive styling and UI design |
+| Vite | Development and build tooling |
+| Lucide Icons | User interface icons |
+| GitHub | Source code hosting and project documentation |
 
-## Responsible AI
+*Note: The technology list should be adjusted to match the actual dependencies and tools generated in the final Lovable project.*
 
-The application promotes responsible and ethical AI usage.
+### AI Implementation
 
-Users are encouraged to:
+The application uses structured prompt templates and frontend-based response logic to simulate AI-assisted productivity workflows.
 
-- Review and verify AI-generated content before using it professionally.
-- Avoid entering confidential company information or sensitive personal data.
-- Verify facts, figures, names and dates independently.
-- Treat AI-generated recommendations as guidance rather than a replacement for human judgement.
+No external AI API or backend service is currently connected.
 
-AI-generated content may contain inaccuracies or incomplete information.
+Live AI-generated responses would require an appropriate AI model integration.
 
-## Getting Started
+---
 
-1. Open the project in the development environment.
-2. Install the required project dependencies using the configured package manager.
-3. Start the development server using the project's configured command.
-4. Open the local development URL displayed in your terminal.
+## 4. Setup Instructions
 
-**Note:** Installation and execution commands depend on the framework and configuration generated for the project. Refer to the project's `package.json` for available scripts.
+### Prerequisites
 
-## Project Objectives
+Before running the application, ensure you have:
 
-This project was developed as part of the **CapaCITI AI Skills Acceleration Programme** to demonstrate the practical application of AI concepts in workplace productivity.
+- Node.js installed.
+- npm or another compatible package manager.
+- Git installed (optional, for cloning the repository).
 
-The project aims to demonstrate:
+### Installation
 
-- Applying AI concepts to solve real-world workplace problems.
-- Designing structured prompts for different productivity tasks.
-- Creating a modern and user-friendly web application.
-- Making generated outputs editable and reusable.
-- Understanding responsible and ethical AI practices.
+**Step 1: Clone the repository**
 
-## Future Improvements
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+```
+
+**Step 2: Navigate to the project folder**
+
+```bash
+cd ai-workplace-productivity-assistant
+```
+
+**Step 3: Install dependencies**
+
+```bash
+npm install
+```
+
+**Step 4: Start the development server**
+
+```bash
+npm run dev
+```
+
+**Step 5: Open the application**
+
+Open the local URL displayed in your terminal, usually:
+
+```text
+http://localhost:5173
+```
+
+---
+
+## 5. Team Members
+
+**Project Type:** Individual Project
+
+**Programme:** CapaCITI AI Skills Acceleration Programme
+
+**Developer:** Willie Junior Swartz
+
+**Development Tool:** Lovable AI
+
+---
+
+## 6. Responsible AI Disclaimer
+
+This application is designed to demonstrate the practical use of AI concepts in workplace productivity.
+
+AI-generated or simulated outputs may contain inaccurate, incomplete or misleading information.
+
+Users should:
+
+- Review and verify all generated content.
+- Avoid sharing confidential company information or sensitive personal data.
+- Verify important facts and recommendations before acting on them.
+- Use human judgement when making workplace decisions.
+
+The application does not replace professional expertise or human decision-making.
+
+---
+
+## 7. Future Improvements
 
 Potential future enhancements include:
 
 - Integration with a live AI model for genuine AI-generated responses.
-- Secure backend integration for API management.
-- User accounts and persistent conversation history.
-- Exporting generated content into document formats.
-- Additional email tones and research formats.
-- Support for multiple languages.
-- Further accessibility and usability improvements.
+- Additional email templates and communication tones.
+- Exporting generated content into downloadable documents.
+- Improved research and summarisation capabilities.
+- Additional workplace productivity tools.
+- Multilingual support.
 
-## License
+---
 
-No license has been specified for this project. A `LICENSE` file can be added if the project is intended for public distribution or reuse under specific terms.
+## 8. Project Objectives
+
+This project demonstrates the ability to:
+
+- Apply AI concepts to practical workplace challenges.
+- Use prompt engineering to structure AI-assisted tasks.
+- Design a modern and responsive web application.
+- Develop user-friendly productivity solutions.
+- Understand responsible and ethical AI implementation.
+
+---
+
+**Developed as part of the CapaCITI AI Skills Acceleration Programme | 2026**
